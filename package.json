@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "sweetalert2": "^11.26.17",
+    "typescript": "^5.9.3"
+  }
+}
